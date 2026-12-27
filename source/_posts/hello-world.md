@@ -7,6 +7,7 @@ tags:
   - 博客
   - Hexo
 description: 博客的第一篇文章：为什么在这里，以及这里会写些什么。
+cover: /img/cover-1.svg
 ---
 
 欢迎来到 **Discrete Wave**。
