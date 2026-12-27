@@ -270,7 +270,7 @@ footer:
   copyright:
     enable: true
     version: true
-  custom_text:
+  custom_text: 保持好奇，保持记录。
 
 # --------------------------------------
 # Aside Settings
